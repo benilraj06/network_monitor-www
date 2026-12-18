@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetSentinel: network monitor and firewall for Android</title>
+<meta name="description" content="See which apps use your network, block them per app, per network or per domain, and get alerted when something changes. No root, no server: everything runs on your phone.">
+<meta name="theme-color" content="#0B1220">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="NetSentinel home">
+      <img src="assets/icon.svg" alt="" width="32" height="32">
+      <span>NetSentinel</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#monitoring">Monitoring</a>
+      <a href="#firewall">Firewall</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#tools">Tools</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <a class="btn btn-sm" href="https://github.com/benilraj06/network_monitor/releases/latest">Download</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Network monitor &amp; firewall for Android 10+</p>
+        <h1>Know what every app <span class="grad">sends, and where.</span></h1>
+        <p class="lede">NetSentinel shows which apps use the network, lets you block or allow each one by Wi-Fi, mobile data, roaming or domain, and alerts you when something changes. It needs no root. Everything runs on your phone through a local VPN, and there's no server: your traffic never leaves the device through NetSentinel.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://github.com/benilraj06/network_monitor/releases/latest">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+            Download the APK
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/benilraj06/network_monitor">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+            View the source
+          </a>
+        </div>
+        <ul class="trust">
+          <li><span class="dot"></span>No root required</li>
+          <li><span class="dot"></span>No account, no cloud</li>
+          <li><span class="dot"></span>Source on GitHub</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="phone"><img src="assets/screens/home.webp" alt="NetSentinel home screen: protection status, live download and upload speed graph, and the apps using the network now" width="600" height="1320"></div>
+        <div class="float-card">
+          <img src="assets/screens/prompt.webp" alt="Connection prompt: Puzzle Game wants to connect to ads.example-network.com, with Allow always, 15 minutes, Wi-Fi only and Block buttons" width="600" height="840" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature index -->
+  <section class="pillars">
+    <div class="wrap pillar-grid">
+      <a class="pillar" href="#monitoring"><span class="ic ic-teal"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 3 5-7 4 4"/></svg></span><b>Live monitoring</b><small>Speed, connections and DNS, per app</small></a>
+      <a class="pillar" href="#firewall"><span class="ic ic-violet"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span><b>Firewall</b><small>Per-app, per-network, per-domain rules</small></a>
+      <a class="pillar" href="#usage"><span class="ic ic-sky"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></span><b>Usage history</b><small>Data plans, Wi-Fi vs mobile</small></a>
+      <a class="pillar" href="#privacy"><span class="ic ic-pink"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><b>Privacy</b><small>Blocklists, encrypted DNS, world map</small></a>
+      <a class="pillar" href="#alerts"><span class="ic ic-amber"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></svg></span><b>Alerts</b><small>New apps, spikes, unsafe Wi-Fi</small></a>
+      <a class="pillar" href="#tools"><span class="ic ic-green"><svg viewBox="0 0 24 24"><path d="M14 7l3-3 3 3-3 3M17 4v0M4 20l9-9M9 4a4 4 0 104 4"/></svg></span><b>Network tools</b><small>Speed test, ping, scanners</small></a>
+    </div>
+  </section>
+
+  <!-- Monitoring -->
+  <section class="feature" id="monitoring">
+    <div class="wrap feature-grid">
+      <div class="feature-copy">
+        <p class="kicker k-teal">Real-time monitoring</p>
+        <h2>Every connection, the moment it happens.</h2>
+        <p>Your live download and upload speed sits in the status bar. Open the app for a smooth graph of the last five minutes, hour or day, and tap any point to see which apps were using the network right then.</p>
+        <ul class="checks">
+          <li>Live connections grouped by app: host, port, protocol, duration and bytes, with a lock for TLS and a badge for known trackers</li>
+          <li>A DNS log of every lookup each app makes</li>
+          <li>Per-app live speed and a "using the network now" list</li>
+          <li>Current network at a glance: Wi-Fi name, mobile, roaming, metered</li>
+        </ul>
+      </div>
+      <div class="feature-shots">
+        <div class="phone"><img src="assets/screens/activity_live.webp" alt="Activity screen listing live connections grouped by app" width="600" height="1320" loading="lazy"></div>
+        <div class="phone phone-back"><img src="assets/screens/app_detail.webp" alt="App detail screen with per-app traffic and connections" width="600" height="1320" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Firewall -->
+  <section class="feature alt" id="firewall">
+    <div class="wrap feature-grid reverse">
+      <div class="feature-copy">
+        <p class="kicker k-violet">Firewall</p>
+        <h2>Ask before an app connects. Or just say no.</h2>
+        <p>Set new apps to <em>Allow</em>, <em>Ask</em> or <em>Block</em>. With <em>Ask</em>, NetSentinel holds the connection and shows a heads-up prompt: allow always, for 15 minutes, on Wi-Fi only, only while the screen is on, or block. The app's own retry picks up your answer, so nothing breaks while you decide.</p>
+        <ul class="checks">
+          <li>Block each app separately on Wi-Fi, mobile data and roaming</li>
+          <li>Rules by domain, IP, IP range, port or country, for one app or all, with optional expiry</li>
+          <li>Lockdown mode: only apps you've allowed can connect</li>
+          <li>Block while the screen is off, temporary access, and per-app speed limits</li>
+          <li>Hold newly installed apps until you approve them</li>
+          <li>Rules apply at once: open connections are re-checked and reset when a new rule blocks them</li>
+        </ul>
+      </div>
+      <div class="feature-shots">
+        <div class="phone"><img src="assets/screens/firewall.webp" alt="Firewall screen with per-app Wi-Fi and mobile toggles" width="600" height="1320" loading="lazy"></div>
+        <div class="phone phone-back"><img src="assets/screens/profiles.webp" alt="Profiles screen: Default, Strict and Travel" width="600" height="1320" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="wrap mini-grid">
+      <div class="mini"><b>Profiles</b><p>Default, Strict, Travel or your own, switching automatically by Wi-Fi network.</p></div>
+      <div class="mini"><b>Bypass list</b><p>Keep VoIP or banking apps outside the firewall when they need it.</p></div>
+      <div class="mini"><b>QUIC blocking</b><p>Optional. Apps fall back to TCP, where host names are visible.</p></div>
+      <div class="mini"><b>Import &amp; export</b><p>Move your rules between phones or keep them in a backup.</p></div>
+    </div>
+  </section>
+
+  <!-- Usage -->
+  <section class="feature" id="usage">
+    <div class="wrap feature-grid">
+      <div class="feature-copy">
+        <p class="kicker k-sky">Usage statistics</p>
+        <h2>Find out where the data plan went.</h2>
+        <p>See each app's usage for today, the last 7 or 30 days, or your billing cycle, split into Wi-Fi and mobile, foreground and background, download and upload. Tap a day on the stacked chart to see that day's apps.</p>
+        <ul class="checks">
+          <li>Data plan tracking: allowance, cycle start day, warning threshold, a projection and days left</li>
+          <li>Optional automatic block when you hit the limit</li>
+          <li>Usage per Wi-Fi network</li>
+          <li>Works without Usage Access too, from NetSentinel's own measurements</li>
+        </ul>
+      </div>
+      <div class="feature-shots single">
+        <div class="phone"><img src="assets/screens/usage.webp" alt="Usage screen with a stacked daily bar chart and per-app totals" width="600" height="1320" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="feature alt" id="privacy">
+    <div class="wrap feature-grid reverse">
+      <div class="feature-copy">
+        <p class="kicker k-pink">Privacy &amp; security</p>
+        <h2>Block trackers. Encrypt DNS. See where data goes.</h2>
+        <p>NetSentinel names each connection from DNS and the TLS server name, without decrypting anything. It then scores every app on the trackers it contacts, the plain-HTTP traffic it sends and the countries it reaches.</p>
+        <ul class="checks">
+          <li>Blocklists for trackers, ads, malware and phishing: a built-in list, popular downloadable lists, or your own URL</li>
+          <li>Encrypted DNS over HTTPS with Cloudflare, Google, Quad9, AdGuard, Mullvad or a custom provider</li>
+          <li>Alerts for unencrypted traffic</li>
+          <li>An opt-in world map of where your data goes, plus blocking by country</li>
+          <li>Warnings for unsecured Wi-Fi, look-alike "evil twin" networks and DNS server changes</li>
+        </ul>
+      </div>
+      <div class="feature-shots single">
+        <div class="phone"><img src="assets/screens/blocklists.webp" alt="Blocklists screen with tracker, ad and malware lists" width="600" height="1320" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alerts -->
+  <section class="feature" id="alerts">
+    <div class="wrap feature-grid">
+      <div class="feature-copy">
+        <p class="kicker k-amber">Alerts</p>
+        <h2>Hear about it when something changes.</h2>
+        <p>Every alert is kept in an inbox, and quiet hours keep the night quiet.</p>
+        <div class="tags">
+          <span>New app online</span><span>App contacts a new server</span><span>Data plan thresholds</span>
+          <span>Hourly usage spikes</span><span>Heavy background use</span><span>New Wi-Fi network</span>
+          <span>Roaming</span><span>Unsafe Wi-Fi</span><span>New device on your Wi-Fi</span><span>Unencrypted traffic</span>
+        </div>
+      </div>
+      <div class="feature-shots single">
+        <div class="phone"><img src="assets/screens/alerts.webp" alt="Alerts inbox" width="600" height="1320" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools + devices -->
+  <section class="feature alt" id="tools">
+    <div class="wrap feature-grid reverse">
+      <div class="feature-copy">
+        <p class="kicker k-green">Network tools &amp; devices</p>
+        <h2>A toolbox in your pocket.</h2>
+        <div class="tool-grid">
+          <div><b>Speed test</b><small>Latency, jitter, download, upload</small></div>
+          <div><b>Ping &amp; traceroute</b><small>Find where it slows down</small></div>
+          <div><b>DNS lookup</b><small>Any record type, across servers</small></div>
+          <div><b>WHOIS</b><small>Who owns that domain or IP</small></div>
+          <div><b>Port scanner</b><small>What a host has open</small></div>
+          <div><b>IP &amp; ISP info</b><small>With a DNS privacy check</small></div>
+          <div><b>Wi-Fi details</b><small>Signal, band, channel, security</small></div>
+          <div><b>Device scanner</b><small>Who else is on your Wi-Fi</small></div>
+        </div>
+        <p>The device scanner guesses what each device is (router, phone, TV, camera, printer, NAS, computer) from the services it offers, rescans every 30 minutes, and alerts you when a new one appears.</p>
+      </div>
+      <div class="feature-shots">
+        <div class="phone"><img src="assets/screens/speed_test.webp" alt="Speed test results" width="600" height="1320" loading="lazy"></div>
+        <div class="phone phone-back"><img src="assets/screens/devices.webp" alt="Devices found on the local network" width="600" height="1320" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Everything else -->
+  <section class="extras">
+    <div class="wrap">
+      <h2 class="center">And the rest of the details.</h2>
+      <div class="extra-grid">
+        <div class="extra"><b>Widgets &amp; tiles</b><p>Home-screen widgets for live speed and a firewall switch, and Quick Settings tiles for the firewall and lockdown.</p></div>
+        <div class="extra"><b>Always on</b><p>Always-on VPN support and start on boot.</p></div>
+        <div class="extra"><b>App lock</b><p>Open NetSentinel only with your fingerprint or screen lock.</p></div>
+        <div class="extra"><b>LAN dashboard</b><p>A token-protected web page on your home network, so you can watch the phone's stats from a computer.</p></div>
+        <div class="extra"><b>Packet capture</b><p>Save traffic to a PCAP file that opens in Wireshark.</p></div>
+        <div class="extra"><b>Backup &amp; export</b><p>Back up and restore as JSON; export connections, DNS and usage as CSV.</p></div>
+        <div class="extra"><b>SOCKS5 chaining</b><p>Use the firewall together with a proxy or VPN provider.</p></div>
+        <div class="extra"><b>Weekly report</b><p>A short notification summing up the week.</p></div>
+        <div class="extra"><b>Your theme</b><p>Material You, or a custom dark and light theme.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery-sec">
+    <div class="wrap">
+      <h2 class="center">Take a look around.</h2>
+    </div>
+    <div class="gallery" tabindex="0" aria-label="Screenshots, scroll sideways">
+      <figure><img src="assets/screens/onboarding.webp" alt="Guided onboarding" loading="lazy" width="600" height="1320"><figcaption>Onboarding</figcaption></figure>
+      <figure><img src="assets/screens/home.webp" alt="Home screen" loading="lazy" width="600" height="1320"><figcaption>Home</figcaption></figure>
+      <figure><img src="assets/screens/firewall.webp" alt="Firewall" loading="lazy" width="600" height="1320"><figcaption>Firewall</figcaption></figure>
+      <figure><img src="assets/screens/activity_live.webp" alt="Live activity" loading="lazy" width="600" height="1320"><figcaption>Live activity</figcaption></figure>
+      <figure><img src="assets/screens/app_detail.webp" alt="App detail" loading="lazy" width="600" height="1320"><figcaption>App detail</figcaption></figure>
+      <figure><img src="assets/screens/usage.webp" alt="Usage" loading="lazy" width="600" height="1320"><figcaption>Usage</figcaption></figure>
+      <figure><img src="assets/screens/alerts.webp" alt="Alerts" loading="lazy" width="600" height="1320"><figcaption>Alerts</figcaption></figure>
+      <figure><img src="assets/screens/devices.webp" alt="Devices" loading="lazy" width="600" height="1320"><figcaption>Devices</figcaption></figure>
+      <figure><img src="assets/screens/speed_test.webp" alt="Speed test" loading="lazy" width="600" height="1320"><figcaption>Speed test</figcaption></figure>
+      <figure><img src="assets/screens/blocklists.webp" alt="Blocklists" loading="lazy" width="600" height="1320"><figcaption>Blocklists</figcaption></figure>
+      <figure><img src="assets/screens/profiles.webp" alt="Profiles" loading="lazy" width="600" height="1320"><figcaption>Profiles</figcaption></figure>
+      <figure><img src="assets/screens/settings.webp" alt="Settings" loading="lazy" width="600" height="1320"><figcaption>Settings</figcaption></figure>
+      <figure><img src="assets/screens/home_light.webp" alt="Home screen in light theme" loading="lazy" width="600" height="1320"><figcaption>Light theme</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <p class="kicker k-teal center">How it works</p>
+      <h2 class="center">A firewall that lives entirely on your phone.</h2>
+      <p class="center narrow">Android lets an app run a local VPN. NetSentinel uses it to see each connection, decide whether it may go out, and then send it on through a normal socket. Nothing is routed through a remote server.</p>
+      <ol class="flow" aria-label="Path of a connection">
+        <li><span class="step">1</span><b>Apps</b><small>open a connection as usual</small></li>
+        <li><span class="step">2</span><b>Local VPN</b><small>hands the packets to NetSentinel</small></li>
+        <li><span class="step">3</span><b>Rule engine</b><small>checks app, network, domain and blocklist rules in memory</small></li>
+        <li><span class="step">4</span><b>Internet</b><small>allowed traffic leaves through a protected socket</small></li>
+      </ol>
+      <div class="how-notes">
+        <div><b>Names without decryption</b><p>Host names come from intercepted DNS and the TLS server name. HTTPS is never decrypted.</p></div>
+        <div><b>Counted once</b><p>Speed is sampled every second, with VPN traffic subtracted so it isn't counted twice.</p></div>
+        <div><b>Fast path</b><p>The packet path never touches the database; decisions come from in-memory rule snapshots.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Limitations -->
+  <section class="limits">
+    <div class="wrap">
+      <h2 class="center">Good to know</h2>
+      <div class="limit-grid">
+        <div><b>One VPN at a time.</b> Android allows only one. To combine NetSentinel with another VPN, use SOCKS5 chaining.</div>
+        <div><b>Ping from other apps</b> (ICMP) doesn't work while the firewall is on. NetSentinel's own tools still do.</div>
+        <div><b>Device names, not MACs.</b> Android 10+ hides MAC addresses, so devices are identified by IP, host name and services.</div>
+        <div><b>Geolocation is opt-in.</b> When on, server IP addresses (never your traffic) are looked up with ipwho.is or ipinfo.io.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap cta-card">
+      <h2>See what your phone is really doing.</h2>
+      <p>Free to download. Requires Android 10 or later.</p>
+      <div class="cta-row center-row">
+        <a class="btn" href="https://github.com/benilraj06/network_monitor/releases/latest">Download the latest release</a>
+        <a class="btn btn-ghost" href="https://github.com/benilraj06/network_monitor">Source on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span class="brand"><img src="assets/icon.svg" alt="" width="24" height="24"> NetSentinel</span>
+    <span class="muted">No root. No server. Your traffic stays yours.</span>
+    <a href="https://github.com/benilraj06/network_monitor">GitHub</a>
+  </div>
+</footer>
+
+</body>
+</html>
